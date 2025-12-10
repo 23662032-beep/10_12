@@ -1,0 +1,154 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #f0f9ff);
+}
+
+/* KHUNG CHÍNH */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* TIÊU ĐỀ */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #3a6ea5;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* KHU NÚT */
+.table-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+/* NÚT CHUNG */
+.btn {
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* NÚT THÊM */
+.btn.green {
+  background: linear-gradient(135deg, #90dbf4, #48cae4);
+  color: #023e8a;
+}
+
+.btn.green:hover {
+  transform: translateY(-2px);
+}
+
+/* NÚT SỬA */
+.btn.yellow {
+  background: linear-gradient(135deg, #caf0f8, #ade8f4);
+  color: #0077b6;
+}
+
+.btn.yellow:hover {
+  opacity: 0.9;
+}
+
+/* NÚT XÓA */
+.btn.red {
+  background: linear-gradient(135deg, #ffb5c2, #ff758f);
+  color: white;
+}
+
+.btn.red:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* BẢNG */
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* HEADER */
+.product-table thead {
+  background: linear-gradient(135deg, #ade8f4, #90dbf4);
+}
+
+.product-table th {
+  padding: 14px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #03045e;
+}
+
+/* CELL */
+.product-table td {
+  padding: 14px;
+  background: #f8fcff;
+  border-bottom: 1px solid #e0f2fe;
+  text-align: center;
+  color: #33415c;
+}
+
+/* HOVER DÒNG */
+.product-table tbody tr:hover td {
+  background: #eef9fd;
+}
+
+/* ẢNH */
+.thumb {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: white;
+  padding: 6px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* GIÁ */
+.product-table td:nth-child(3) {
+  color: #0077b6;
+  font-weight: bold;
+}
+
+/* ĐÁNH GIÁ */
+.product-table td:nth-child(4) {
+  color: #48cae4;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 6px 14px;
+  }
+
+  .thumb {
+    width: 60px;
+    height: 60px;
+  }
+}

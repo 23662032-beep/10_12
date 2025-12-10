@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Banner Xanh Biển</title>
+
+  <!-- ICON GIỎ HÀNG -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f1f5f9;
+    }
+
+    /*************** BANNER ***************/
+    .banner {
+      height: 100px;
+      background: linear-gradient(to right, #0b3c5d, #062b44);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+    }
+
+    /*************** LOGO ***************/
+    #logo-container {
+      display: flex;
+      align-items: center;
+    }
+    .logo {
+      max-height: 70px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .logo:hover {
+      transform: scale(1.06);
+    }
+
+    /*************** MENU ***************/
+    .menutrai {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+    .menutrai li {
+      position: relative;
+    }
+    .menutrai a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 8px;
+      transition: 0.3s;
+      letter-spacing: 0.5px;
+    }
+    .menutrai a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background-color: #00c2ff;
+      left: 0;
+      bottom: -5px;
+      transition: 0.3s;
+    }
+    .menutrai a:hover {
+      color: #00c2ff;
+    }
+    .menutrai a:hover::after {
+      width: 100%;
+    }
+
+    /*************** SEARCH + CART ***************/
+    #search-cart {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    #search {
+      background: white;
+      border-radius: 25px;
+      display: flex;
+      overflow: hidden;
+    }
+    .search-input {
+      border: none;
+      outline: none;
+      padding: 8px 15px;
+      width: 200px;
+      font-size: 14px;
+    }
+    .search-btn {
+      border: none;
+      background: #00c2ff;
+      color: white;
+      padding: 8px 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .search-btn:hover {
+      background: #00a0d1;
+    }
+
+    /*************** CART ***************/
+    .cart-container {
+      background: white;
+      padding: 8px 15px;
+      border-radius: 25px;
+      position: relative;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    .cart-container:hover {
+      transform: scale(1.1);
+    }
+    .cart-container i {
+      font-size: 18px;
+      color: #0b3c5d;
+    }
+    .cart-count {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      background: #ff3333;
+      color: white;
+      width: 18px;
+      height: 18px;
+      font-size: 12px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /*************** CONTENT DEMO ***************/
+    .content {
+      padding: 30px;
+    }
+
+    /*************** RESPONSIVE ***************/
+    @media (max-width: 768px) {
+      .banner {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        padding: 15px;
+      }
+      .menutrai {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .search-input {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="banner">
+
+  <!-- LOGO -->
+  <div id="logo-container">
+    <img src="https://via.placeholder.com/200x70?text=LOGO" class="logo">
+  </div>
+
+  <!-- MENU -->
+  <ul class="menutrai">
+    <li><a href="#">Trang chủ</a></li>
+    <li><a href="#">Sản phẩm</a></li>
+    <li><a href="#">Khuyến mãi</a></li>
+    <li><a href="#">Tin tức</a></li>
+    <li><a href="#">Liên hệ</a></li>
+  </ul>
+
+  <!-- SEARCH + CART -->
+  <div id="search-cart">
+
+    <div id="search">
+      <input type="text" class="search-input" placeholder="Tìm sản phẩm...">
+      <button class="search-btn">🔍</button>
+    </div>
+
+    <div class="cart-container">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cart-count">5</span>
+    </div>
+
+  </div>
+
+</div>
+
+<div class="content">
+  <h1>Giao diện xanh biển đậm</h1>
+  <p>Phong cách chuyên nghiệp – công nghệ – hiện đại.</p>
+</div>
+
+</body>
+</html>

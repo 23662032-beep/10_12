@@ -1,0 +1,172 @@
+.giohang-container {
+  width: 95%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", system-ui;
+}
+/* TIÊU ĐỀ */
+.giohang-container h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 26px;
+  color: #062b44;
+}
+
+/* RỖNG */
+.empty {
+  text-align: center;
+  font-size: 18px;
+  color: #6c7a89;
+}
+
+/* BẢNG */
+.giohang-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.giohang-table thead {
+  background: linear-gradient(135deg, #0b3c5d, #062b44);
+  color: white;
+}
+
+.giohang-table th,
+.giohang-table td {
+  padding: 14px;
+  text-align: center;
+}
+
+/* DÒNG */
+.giohang-table tbody tr:nth-child(even) {
+  background: #f2f9fd;
+}
+
+.giohang-table tbody tr:hover {
+  background: #e6f2f8;
+}
+
+/* NÚT + - */
+.giohang-table button {
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #eef5fb;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.giohang-table button:hover {
+  background: #d9ecf8;
+}
+
+/* SỐ LƯỢNG */
+.sl {
+  margin: 0 14px;
+  font-weight: bold;
+  color: #0b3c5d;
+}
+
+/* NÚT XÓA */
+.xoa {
+  background: linear-gradient(135deg, #ff4d4d, #d90429);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.xoa:hover {
+  opacity: 0.9;
+}
+
+/* PHẦN DƯỚI */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+/* TỔNG TIỀN */
+.tongtien {
+  font-size: 22px;
+  color: #0077b6;
+  font-weight: bold;
+}
+
+/* THANH TOÁN */
+.thanhtoan {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #00c2ff, #0077b6);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thanhtoan:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #00a5dd, #005f8a);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .giohang-table,
+  .giohang-table thead,
+  .giohang-table tbody,
+  .giohang-table th,
+  .giohang-table td,
+  .giohang-table tr {
+    display: block;
+  }
+
+  .giohang-table thead {
+    display: none;
+  }
+
+  .giohang-table tr {
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  }
+
+  .giohang-table td {
+    position: relative;
+    padding-left: 50%;
+    text-align: right;
+    color: #062b44;
+  }
+
+  .giohang-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+    color: #0077b6;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .thanhtoan {
+    width: 100%;
+  }
+
+  .tongtien {
+    text-align: center;
+  }
+}
